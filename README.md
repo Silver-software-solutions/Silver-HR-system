@@ -6,11 +6,11 @@ The application lives in [`backend/`](backend/README.md). That README has the fu
 
 ## What it is
 
-The company runs out of several cities, each with branches, and each branch with departments. The system holds employee records at that structure, plus the API the front end and the mobile app use.
+The company runs out of several cities, each with branches, and each branch with departments. The system holds employee records at that structure and exposes the API the rest of the product uses.
 
 ## Access control
 
-Access is scoped to city, branch or department: a user sees the records for their own scope, not the whole company. The scope is enforced on the queryset, so a list endpoint and a detail endpoint answer with the same rules.
+Access is scoped to city, branch or department: a user sees the records for their own scope, not the whole company.
 
 ## Tests
 
